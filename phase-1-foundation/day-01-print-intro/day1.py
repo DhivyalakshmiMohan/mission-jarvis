@@ -12,3 +12,4 @@ print(text.replace("dhivyalakshmi  Mohan","dhivya"))
 word=text.split()
 print(word)
 print("".join(word))
+print(text[1:10])#hivyalaks
